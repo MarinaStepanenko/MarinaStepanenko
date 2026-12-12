@@ -11,16 +11,16 @@
 
 ## Стек
 
-Python · Django · Django REST Framework · PostgreSQL · SQL · JWT · Docker · Git · Linux · Swagger · unittest
+Python · Django · Django REST Framework · PostgreSQL · SQL · JWT · Docker · Git · Linux · Swagger · pytest
 
 ## Проекты
 
 | Проект | Что внутри |
 |---|---|
 | [DiplomaProject](https://github.com/MarinaStepanenko/DiplomaProject) | Платформа самообучения: роли, JWT, PostgreSQL, Docker, Swagger, тесты |
-| [drf-project](https://github.com/MarinaStepanenko/drf-project) | Учебный проект на Django REST Framework |
+| [drf-project](https://github.com/MarinaStepanenko/drf-project) | API курсов, материалов и платежей на DRF |
 | [HabitsProject](https://github.com/MarinaStepanenko/HabitsProject) | Трекер привычек на Django/DRF |
 | [Django_Project](https://github.com/MarinaStepanenko/Django_Project) | Учебный интернет-магазин на Django: каталог, блог, Bootstrap |
 | [Project_BD](https://github.com/MarinaStepanenko/Project_BD) | Сбор данных о вакансиях hh.ru и загрузка в PostgreSQL |
-| [Project_api](https://github.com/MarinaStepanenko/Project_api) | Работа с API hh.ru: получение и обработка вакансий |
-| [Curse_work_1_bank_operations](https://github.com/MarinaStepanenko/Curse_work_1_bank_operations) | Анализ банковских транзакций, JSON- и Excel-отчёты |
+| [Project_api](https://github.com/MarinaStepanenko/Project_api) | Работа с OpenSky API: самолёты над страной, JSON, pytest |
+| [Curse_work_1_bank_operations](https://github.com/MarinaStepanenko/Curse_work_1_bank_operations) | Анализ банковских транзакций: отчёты, кэшбэк, CSV/Excel, pytest |
