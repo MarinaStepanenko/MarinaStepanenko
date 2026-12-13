@@ -6,7 +6,7 @@
 Ищу junior-позицию в Москве или удалённо.
 
 - Email: m4liwka007@yandex.ru
-- Резюме на hh.ru: <https://hh.ru/resume/003e5fc3ff112721a00039ed1f3237776b7842>
+- Резюме: [PDF](https://disk.yandex.ru/i/6eVKkPSNQZG6Nw) · [hh.ru](https://hh.ru/resume/003e5fc3ff112721a00039ed1f3237776b7842)
 - Демо дипломного проекта: http://81.26.181.29:8001/api/docs/
 
 ## Стек
